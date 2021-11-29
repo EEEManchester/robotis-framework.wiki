@@ -1,4 +1,3 @@
-# Set Up Guide
 This page details the set up for using the actuators.
 
 ## Pre-requisite
